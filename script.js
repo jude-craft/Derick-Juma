@@ -244,7 +244,7 @@ const certificationsData = [
         description: "Completed the ALX Professional Foundations program, developing essential professional skills in communication, collaboration, problem-solving, and career development.",
         credentialUrl: null
     },
-       {
+    {
         name: "Power Learn Project (PLP) Software Development",
         issuer: "Power Learn Project",
         date: "November 2025",
@@ -271,7 +271,7 @@ function renderHero() {
         <p class="bio">${profileData.bio}</p>
         <div class="hero-buttons">
             <a href="#projects" class="btn btn-primary">View Projects</a>
-            <a href="resume/Derick_Juma_Resume.pdf" download class="btn btn-secondary btn-download">
+            <a href="resume/Derick_Juma_resume.pdf" download class="btn btn-secondary btn-download">
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                     <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
                     <polyline points="7 10 12 15 17 10"/>
