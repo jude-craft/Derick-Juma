@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project
 
-Single-page static portfolio site for Derick Juma (mobile developer). Three files: `index.html`, `style.css`, `script.js`. No build system, no package manager, no tests.
+Single-page static portfolio site for Derick Juma (aspiring data engineer). Three files: `index.html`, `style.css`, `script.js`. No build system, no package manager, no tests.
 
 ## Development
 
