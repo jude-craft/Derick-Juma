@@ -16,7 +16,7 @@ const profileData = {
     name: "Derick Juma",
     greeting: "Hi, I'm",
     role: "Data Engineer",
-    bio: "I design and build reliable, scalable data pipelines and cloud-based data solutions. I focus on batch processing, distributed data processing, data transformation, and analytics engineering — turning raw data into trustworthy, actionable insights.",
+    bio: "I design and build reliable, scalable data pipelines and cloud-based data solutions, leveraging my background in Software Engineering. I focus on batch processing, distributed data processing, data transformation, and analytics engineering, turning raw data into trustworthy, actionable insights.",
     image: "profile.jpeg",
     contact: {
         email: "derekjude254@gmail.com",
