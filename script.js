@@ -15,8 +15,8 @@ const EMAILJS_CONFIG = {
 const profileData = {
     name: "Derick Juma",
     greeting: "Hi, I'm",
-    role: "Mobile Software Engineer",
-    bio: "I architect and build scalable mobile applications using Flutter and Native Kotlin. I focus on clean architecture, robust backend integration, and delivering high-performance user experiences from the first line of code to Play Store deployment.",
+    role: "Data Engineer",
+    bio: "I design and build reliable, scalable data pipelines and cloud-based data solutions. I focus on batch processing, distributed data processing, data transformation, and analytics engineering — turning raw data into trustworthy, actionable insights.",
     image: "profile.jpeg",
     contact: {
         email: "derekjude254@gmail.com",
@@ -52,122 +52,149 @@ const socialLinks = [
 
 const experienceData = [
     {
-        company: "The Brand AI",
-        role: "Flutter Developer (Intern)",
-        duration: "August 2025 — May 2026",
-        bullets: [
-            "Spearheading the modernization of the mobile application architecture and user interface.",
-            "Successfully integrated the Paystack payment gateway to enable secure and efficient user transactions.",
-            "Continuously optimizing app performance for speed and developing new features to support team collaboration."
-        ]
-    },
-    {
-        company: "Kilimo Afya Startup",
-        role: "Full-Stack Mobile Engineer",
-        duration: "December 2025 —",
+        company: "Kilimo Afya",
+        role: "Software Engineer",
+        duration: "December 2025 — June 2026",
         bullets: [
             "Engineered automated data scraping pipelines using Python and cron jobs to aggregate multi-source data into MongoDB.",
             "Developed robust Flask APIs to serve backend data efficiently.",
-            "Designed and implemented intuitive, high-performance frontend interfaces using Flutter, integrating seamlessly with the custom backend."
+            "Designed and implemented frontend interfaces using Flutter, integrating seamlessly with the custom backend."
+        ]
+    },
+    {
+        company: "The Brand AI",
+        role: "Flutter Developer",
+        duration: "August 2025 — May 2026",
+        bullets: [
+            "Spearheaded the modernization of the mobile application architecture and user interface.",
+            "Integrated the Paystack payment gateway for secure and efficient user transactions.",
+            "Optimized app performance and developed new features to support team collaboration."
         ]
     }
 ];
 
 const skillsData = [
     {
-        category: "Mobile Development",
+        category: "Languages",
         skills: [
-            "Flutter",
-            "Dart",
-            "Kotlin",
-            "Jetpack Compose",
-            "Android SDK",
-            "Material Design",
-            "State Management (Bloc, Provider, Riverpod)",
-            "Firebase",
-            "RESTful APIs"
-        ]
-    },
-    {
-        category: "Backend & Database",
-        skills: [
-            "Spring Boot",
             "Python",
-            "Node.js",
-            "PostgreSQL",
-            "MongoDB",
-            "MySQL",
-            "GraphQL",
-            "Microservices"
+            "SQL",
+            "PySpark"
         ]
     },
     {
-        category: "Tools & Technologies",
+        category: "Data Engineering",
         skills: [
-            "Git & GitHub",
+            "Apache Spark",
+            "ETL/ELT",
+            "Data Modeling",
+            "Data Quality",
+            "Databricks"
+        ]
+    },
+    {
+        category: "Orchestration",
+        skills: [
+            "Apache Airflow",
+            "Kestra"
+        ]
+    },
+    {
+        category: "Databases & Warehousing",
+        skills: [
+            "PostgreSQL",
+            "BigQuery",
+            "AWS Athena"
+        ]
+    },
+    {
+        category: "Cloud & Infrastructure",
+        skills: [
+            "GCP",
+            "AWS (S3)",
+            "Terraform"
+        ]
+    },
+    {
+        category: "Tools",
+        skills: [
             "Docker",
-            "CI/CD (GitHub Actions)",
-            "Figma",
-            "Postman",
-            "VS Code",
-            "Android Studio",
-            "Agile/Scrum"
+            "Docker Compose",
+            "Git",
+            "GitHub Actions",
+            "Linux",
+            "dbt"
         ]
     }
 ];
 
 const projectsData = [
     {
-        name: "InVoice",
-        description: "A B2B productivity tool that lets field tradespeople — agency owners, solopreneurs, freelancers, plumbers, electricians and contractors — generate PDF invoices entirely through voice or text dictation. Live on the Google Play Store.",
-        technologies: ["Flutter", "Dart", "Speech-to-Text", "PDF Generation"],
+        name: "Octopulse Lakehouse",
+        description: "A cost-optimized medallion lakehouse processing GitHub event data, with Bronze, Silver, and Gold layers, schema handling, AWS S3 storage, and an Apache Superset dashboard.",
+        technologies: ["PySpark", "Python", "SQL", "AWS S3", "AWS Athena", "Apache Superset", "Docker Compose"],
+        image: "screenshots/octopulse-lakehouse.png",
+        landscape: true,
+        links: {
+            github: "https://github.com/jude-craft/octopulse",
+            demo: null
+        }
+    },
+    {
+        name: "Kenya Agri-Climate Data Pipeline",
+        description: "A batch pipeline combining over 20 years of Kenyan climate and agricultural market data to analyze relationships between weather patterns and commodity prices.",
+        technologies: ["Python", "Terraform", "Kestra", "dbt", "BigQuery", "GCS"],
+        image: "screenshots/kenya-agri-climate.jpg",
+        landscape: true,
+        links: {
+            github: "https://github.com/jude-craft/kenya-agri-climate-data-pipeline",
+            demo: null
+        }
+    },
+    {
+        name: "Pan-African Air Quality Pipeline",
+        description: "A batch data pipeline ingesting air quality readings from OpenAQ and AirQo, normalizing heterogeneous sensor schemas, and analyzing city- and station-level pollution trends across Africa.",
+        technologies: ["PySpark", "Python", "Apache Airflow", "AWS"],
+        image: null,
+        landscape: true,
+        links: {
+            github: "https://github.com/jude-craft/pan-africa-air-quality",
+            demo: null
+        }
+    },
+    {
+        name: "Spotify Dataset SQL Analysis",
+        description: "Analyzed Spotify streaming data using PostgreSQL, progressing from data ingestion and cleaning to exploratory analysis and answering 13 analytical questions using advanced SQL techniques, including JOINs, subqueries, and aggregations, alongside query optimization with indexing and EXPLAIN ANALYZE",
+        technologies: ["PostgreSQL", "SQL"],
+        image: "screenshots/spotify-sql-analysis.jpg",
+        landscape: true,
+        links: {
+            github: "https://github.com/jude-craft/spotify-dataset-querying-sql",
+            demo: null
+        }
+    },
+    {
+        name: "Retail Market Expansion SQL Analytics",
+        description: "Analyzed coffee retail sales across Indian cities using CTEs, window functions, and joins to identify revenue performance, rental efficiency, and market growth opportunities.",
+        technologies: ["PostgreSQL", "SQL"],
+        image: "screenshots/retail-expansion.jpg",
+        landscape: true,
+        links: {
+            github: "https://github.com/jude-craft/retail-expansion-sql-analytics",
+            demo: null
+        }
+    },
+    {
+        name: "InVoice AI",
+        description: "A published application that converts voice input into structured PDF invoices using a Python backend and API-based data extraction.",
+        technologies: ["Python", "REST APIs", "Flutter"],
         image: "screenshots/InVoice.png",
+        landscape: false,
         links: {
             github: null,
             demo: "https://play.google.com/store/apps/details?id=com.judecrafts.invoice"
         }
-    },
-    {
-        name: "PesaLens",
-        description: "An automated, local-first expense tracking application designed to securely parse and log M-Pesa transactions. Live in production on the Google Play Store.",
-        technologies: ["Kotlin", "Jetpack Compose", "Android", "Room DB"],
-        image: "screenshots/PesaLens.png",
-        links: {
-            github: null,
-            demo: "https://play.google.com/store/apps/details?id=com.judecraft.pesalens"
-        }
-    },
-    {
-        name: "AfyaSmart",
-        description: "A medical AI assistant integrated directly with Google Gemini, designed to provide intelligent diagnostic support and user-friendly health insights.",
-        technologies: ["Mobile Development", "Google Gemini API", "AI/ML"],
-        image: "screenshots/AfyaSmart.jpeg",
-        links: {
-            github: "https://github.com/jude-craft/Unistay.git",
-            demo: null
-        }
-    },
-    {
-        name: "Unistay",
-        description: "A customized housing recommendation platform for Meru University students. It serves predictions by fetching data from a PostgreSQL database, powered by XGBoost and Random Forest models trained on primary data.",
-        technologies: ["Flutter", "PostgreSQL", "XGBoost", "Random Forest"],
-        image: "screenshots/unistay.png",
-        links: {
-            github: "https://github.com/jude-craft/Unistay.git",
-            demo: null
-        }
-    },
-    {
-        name: "ShopMate",
-        description: "An inventory and sales management application built to help shopkeepers accurately maintain stock records, log daily sales, and actively track their profit margins.",
-        technologies: ["Flutter", "Dart", "Database Management"],
-        image: "screenshots/Shopmate.jpg",
-        links: {
-            github: "https://github.com/jude-craft/ShopMate.git",
-            demo: null
-        }
     }
-    
 ];
 
 const educationData = [
@@ -175,31 +202,23 @@ const educationData = [
         degree: "Bachelor of Science in Data Science",
         institution: "Meru University of Science & Technology",
         period: "2024 — 2028",
-        description: "Focusing on data analytics, machine learning, and robust software engineering practices. Actively bridging the gap between AI and mobile ecosystems.",
+        description: "Focusing on data analytics, machine learning, and robust software engineering practices. Building expertise in data engineering, distributed systems, and cloud-based data solutions.",
         achievements: [
-            "Lead, Meru University Android Community",
-            "Mentoring students in dual-stack mobile development using Kotlin, Jetpack Compose, and Flutter.",
-            "Organizing and executing community technical workshops and networking events."
+            "Building data engineering projects with Apache Spark, Airflow, and cloud platforms.",
+            "Applying data modeling, ETL pipeline design, and analytics engineering in coursework and personal projects."
         ]
     }
 ];
 
 const certificationsData = [
     {
-        name: "Power Learn Project (PLP) Software Development",
-        issuer: "Power Learn Project",
-        date: "November 2025",
-        image: "certificates/plp-certificate-1.png",
-        description: "Completed a 16-week Software Development program covering Python, Web Tech, and Databases, with a core specialization in Mobile-Friendly PWAs using Dart and Flutter.",
-        credentialUrl: null
-    },
-    {
-        name: "ALX Freelancer Academy",
+        name: "ALX Data Analytics",
         issuer: "ALX Ventures",
-        date: "March 2026",
-        image: "certificates/117-freelancer-academy-4-week-certificate-derrick-juma.png",
-        description: "Completed the intensive 4-week ALX Ventures Freelancer Academy program. Issued March 2026.",
+        date: "July 2026",
+        image: "certificates/Data-Analytics.png",
+        description: "Completed the ALX Data Analytics Program, developing practical skills in data analysis, data visualization, and extracting insights to support data-driven decision-   making.",
         credentialUrl: null
+
     },
     {
         name: "ALX AI Career Essentials",
@@ -209,7 +228,6 @@ const certificationsData = [
         description: "Graduated from the AI Career Essentials program, mastering the practical application of AI tools. Issued May 2026.",
         credentialUrl: "https://ehub.alxafrica.com/ob3/verify-certificate/8a44701d-1b73-47fb-90eb-6ec9f5469c7c"
     },
-
     {
         name: "Kaggle Python",
         issuer: "Kaggle",
@@ -219,14 +237,23 @@ const certificationsData = [
         credentialUrl: null
     },
     {
-        name: "Kaggle Intro to Programming",
-        issuer: "Kaggle",
+        name: "ALX Professional Foundations",
+        issuer: "ALX",
         date: "May 2026",
-        image: "certificates/Derrick%20Juma%20-%20Intro%20to%20Programming.png",
-        description: "Successfully completed the foundational programming course. Issued May 2026.",
+        image: "certificates/professional-foundations.png",
+        description: "Completed the ALX Professional Foundations program, developing essential professional skills in communication, collaboration, problem-solving, and career development.",
         credentialUrl: null
-    }
+    },
+       {
+        name: "Power Learn Project (PLP) Software Development",
+        issuer: "Power Learn Project",
+        date: "November 2025",
+        image: "certificates/plp-certificate-1.png",
+        description: "Completed a 16-week Software Development program covering Python, Web Technologies, and Databases.",
+        credentialUrl: null
+    },
 ];
+
 
 const certIcon = `<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="6"></circle><path d="M8.5 13.5 7 22l5-3 5 3-1.5-8.5"></path></svg>`;
 
@@ -281,7 +308,7 @@ function renderProjects() {
 
     projectsGrid.innerHTML = projectsData.map(project => `
         <article class="project-card">
-            <div class="project-image-container">
+            <div class="project-image-container${project.landscape ? ' landscape' : ''}">
                 ${project.image
             ? `<img src="${project.image}" alt="${project.name}" class="project-image" loading="lazy">`
             : `<div class="project-placeholder" aria-hidden="true">${project.name.charAt(0)}</div>`
